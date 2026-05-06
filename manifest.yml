@@ -1,0 +1,8 @@
+applications:
+- name: cf-multi-buildpack-hello
+  memory: 256M
+  disk_quota: 512M
+  buildpacks:
+  - python_buildpack
+  - nodejs_buildpack
+  command: npm start
